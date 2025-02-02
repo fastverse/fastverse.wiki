@@ -18,7 +18,7 @@ A benchmark can have the following desirable features:
 
 ID | Feature Name
 -- | ------------
-S  | Different Data Sizes
+S  | Different Data Sizes (Number of Rows)
 T  | Different Data Types (Integer, Double, String, etc.)
 C  | Different Cardinality (Number of Groups)
 R  | Real Data (Not Generated)
