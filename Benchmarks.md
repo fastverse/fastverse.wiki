@@ -5,7 +5,7 @@ User contributed benchmarks involving *fastverse* packages. Please feel free to 
 
 Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
-[Database-like ops benchmark](https://duckdblabs.github.io/db-benchmark/) | Linux Server (AWS E6i) | Recurring | [DuckDB Labs](https://github.com/duckdblabs) | S T C L
+[Database-like ops benchmark](https://duckdblabs.github.io/db-benchmark/) | Linux Server 256Gb (AWS E6i) | Recurring | [DuckDB Labs](https://github.com/duckdblabs) | S T C L
 [DataFrame package benchmark](https://github.com/AdrianAntico/Benchmarks?tab=readme-ov-file#background) | Windows Server 256Gb | June 2024 | [Adrian Antico](https://github.com/AdrianAntico) | S T C R L
 [*collapse*, *arrow*, and *data.table*](https://htmlpreview.github.io/?https://raw.githubusercontent.com/SebKrantz/collapse/master/misc/arrow%20benchmark/arrow_benchmark.html) ([source](https://github.com/SebKrantz/collapse/tree/master/misc/arrow%20benchmark)) | M1 MAC 16GB |
 [*collapse* and *dplyr*](https://sebkrantz.github.io/collapse/articles/collapse_and_dplyr.html#benchmarks) | Windows Laptop 8Gb | January 2021 | [Sebastian Krantz](https://sebastiankrantz.com/) | S T R
