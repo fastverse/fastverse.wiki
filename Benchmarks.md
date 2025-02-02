@@ -13,7 +13,7 @@ Title + Link | System | Date | Author | Features
 Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
 [Benchmarking rolling window functions in R](https://roald-arboel.com/blog/posts/2024/10/03/Benchmark-rolling/) | - | October 2024 | [Mikkel Roald-Arbøl](https://roald-arboel.com) | C 
-[Joins: *collapse* vs. *data.table*](https://rpubs.com/zander-prinsloo/1114652) | - | 2024 | [Zander Prinsloo](https://github.com/zander-prinsloo) | TC
+[Joins: *collapse* vs. *data.table*](https://rpubs.com/zander-prinsloo/1114652) | - | 2024 | [Zander Prinsloo](https://github.com/zander-prinsloo) | T C
 ***
 A benchmark can have the following desirable features: 
 
