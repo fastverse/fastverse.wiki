@@ -7,7 +7,7 @@ Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
 [Database-like ops benchmark](https://duckdblabs.github.io/db-benchmark/) | Linux Server (AWS E6i) | Recurring | [DuckDB Labs](https://github.com/duckdblabs) | S T C L
 [DataFrame package benchmark](https://github.com/AdrianAntico/Benchmarks) | Windows 10 Server | June 2024 | [Adrian Antico](https://github.com/AdrianAntico) | S T C R L
-[*collapse* and *dplyr*](https://sebkrantz.github.io/collapse/dev/articles/collapse_and_dplyr.html#benchmarks) | Windows 8.1 Laptop | January 2021 | [Sebastian Krantz](https://sebastiankrantz.com/) | S T R
+[*collapse* and *dplyr*](https://sebkrantz.github.io/collapse/articles/collapse_and_dplyr.html#benchmarks) | Windows 8.1 Laptop | January 2021 | [Sebastian Krantz](https://sebastiankrantz.com/) | S T R
 
 ## Specific Functionality Benchmarks
 
