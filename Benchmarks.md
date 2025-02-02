@@ -1,4 +1,4 @@
-User contributed benchmarks involving *fastverse* packages. Please add yours under the respective category.
+User contributed benchmarks involving *fastverse* packages. Please feel free to add yours.
 ***
 
 ## General Benchmarks
