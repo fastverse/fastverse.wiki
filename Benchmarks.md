@@ -1,4 +1,13 @@
-User contributed benchmarks involving *fastverse* packages. Please feel free to add yours.
+User contributed benchmarks involving *fastverse* packages. Please feel free to add yours. Desirable features: 
+
+ID | Feature Name
+-- | ------------
+S  | Different Data Sizes (Number of Rows)
+T  | Different Data Types (Integer, Double, String, etc.)
+C  | Different Cardinality (Number of Groups)
+R  | Real Data (Not Generated)
+L  | Different Languages (R, Python, etc.)
+
 ***
 
 ## General Benchmarks
@@ -19,15 +28,3 @@ Title + Link | System | Date | Author | Features
 [Joins: *collapse* vs. *data.table*](https://rpubs.com/zander-prinsloo/1114652) | - | 2024 | [Zander Prinsloo](https://github.com/zander-prinsloo) | T C
 [P-value simulation](https://andrewghazi.github.io/posts/collapse_is_sick/sick.html) | - | November 2023 | [Andrew Ghazi](https://github.com/andrewGhazi) |
 [Unique values: *collapse* vs. *data.table* vs. *dplyr*](https://johnmackintosh.net/blog/2020-11-25-collapse/#post-publishing-update) | - | December 2020 | [John MacKintosh](https://github.com/johnmackintosh) | T R
-
-
-***
-A benchmark can have the following desirable features: 
-
-ID | Feature Name
--- | ------------
-S  | Different Data Sizes (Number of Rows)
-T  | Different Data Types (Integer, Double, String, etc.)
-C  | Different Cardinality (Number of Groups)
-R  | Real Data (Not Generated)
-L  | Different Languages (R, Python, etc.)
