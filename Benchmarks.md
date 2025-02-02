@@ -7,7 +7,7 @@ Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
 [Database-like ops benchmark](https://duckdblabs.github.io/db-benchmark/) | Linux Server 256Gb (E6i) | Recurring | [DuckDB Labs](https://github.com/duckdblabs) | S T C L
 [DataFrame package benchmark](https://github.com/AdrianAntico/Benchmarks?tab=readme-ov-file#background) | Windows Server 256Gb | June 2024 | [Adrian Antico](https://github.com/AdrianAntico) | S T C R L
-[*collapse*, *arrow*, and *data.table*](https://htmlpreview.github.io/?https://raw.githubusercontent.com/SebKrantz/collapse/master/misc/arrow%20benchmark/arrow_benchmark.html) ([source](https://github.com/SebKrantz/collapse/tree/master/misc/arrow%20benchmark)) | M1 Mac 16Gb | August 2022 | [Sebastian Krantz](https://sebastiankrantz.com/) | T C R
+[*collapse*, *arrow*, and *data.table*](https://htmlpreview.github.io/?https://raw.githubusercontent.com/SebKrantz/collapse/master/misc/arrow%20benchmark/arrow_benchmark.html) ([source](https://github.com/SebKrantz/collapse/tree/master/misc/arrow%20benchmark)) | M1 MacBook Pro 16Gb | August 2022 | [Sebastian Krantz](https://sebastiankrantz.com/) | T C R
 [*collapse* and *dplyr*](https://sebkrantz.github.io/collapse/articles/collapse_and_dplyr.html#benchmarks) | Windows Laptop 8Gb | January 2021 | [Sebastian Krantz](https://sebastiankrantz.com/) | S T R
 [*collapse* intro benchmark](https://sebkrantz.github.io/Rblog/2020/08/31/welcome-to-collapse/#benchmark) | Windows Laptop 8Gb | August 2020 | [Sebastian Krantz](https://sebastiankrantz.com/) | T R
 
