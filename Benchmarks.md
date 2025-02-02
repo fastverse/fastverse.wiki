@@ -18,8 +18,8 @@ A benchmark can have the following desirable features:
 
 ID | Feature Name
 -- | ------------
-A  | Different Data Sizes
-B  | Different Data Types (Integer, Double, String, etc.)
+S  | Different Data Sizes
+T  | Different Data Types (Integer, Double, String, etc.)
 C  | Different Cardinality (Number of Groups)
-D  | Real Data (Not Generated)
-E  | Different Languages (R, Python, etc.)
+R  | Real Data (Not Generated)
+L  | Different Languages (R, Python, etc.)
