@@ -1,4 +1,4 @@
-Benchmarks involving *fastverse* packages. Please add yours. There are two categories: general benchmarks and specific functionality.
+Benchmarks involving *fastverse* packages. Please add yours under the respective category.
 
 
 ## General Benchmarks
@@ -7,7 +7,7 @@ Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
 
 
-## Specific Benchmarks
+## Specific Functionality Benchmarks
 
 
 Title + Link | System | Date | Author | Features
