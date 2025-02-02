@@ -12,7 +12,7 @@ Title + Link | System | Date | Author | Features
 
 Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
-
+[Benchmarking rolling window functions in R](https://roald-arboel.com/blog/posts/2024/10/03/Benchmark-rolling/) | - | October 2024 | [Mikkel Roald-Arbøl](https://roald-arboel.com) | C 
 
 ***
 A benchmark can have the following desirable features: 
