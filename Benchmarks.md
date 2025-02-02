@@ -6,7 +6,7 @@ User contributed benchmarks involving *fastverse* packages. Please add yours und
 Title + Link | System | Date | Author | Features
 ------------ | ------ | ---- | ------ | --------
 [Database-like ops benchmark](https://duckdblabs.github.io/db-benchmark/) | Linux Server (AWS E6i) | Recurring | [DuckDB Labs](https://github.com/duckdblabs) | S T C L
-
+[DataFrame package benchmark](https://github.com/AdrianAntico/Benchmarks) | Windows 10 Server | June 2024 | [Adrian Antico](https://github.com/AdrianAntico) | S T C R L
 ## Specific Functionality Benchmarks
 
 
