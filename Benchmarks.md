@@ -30,3 +30,4 @@ Title + Link | System | Date | Author | Features
 [Joins: *collapse* vs. *data.table*](https://rpubs.com/zander-prinsloo/1114652) | - | 2024 | [Zander Prinsloo](https://github.com/zander-prinsloo) | T C
 [Unique values: *collapse* vs. *data.table* vs. *dplyr*](https://johnmackintosh.net/blog/2020-11-25-collapse/#post-publishing-update) | - | December 2020 | [John MacKintosh](https://github.com/johnmackintosh) | T R
 [300k p-value simulation](https://andrewghazi.github.io/posts/collapse_is_sick/sick.html) | - | November 2023 | [Andrew Ghazi](https://github.com/andrewGhazi) |
+[Panel-lags and demeaning (slide 40)](https://raw.githubusercontent.com/SebKrantz/collapse/master/misc/useR2022%20presentation/collapse_useR2022_final.pdf) | M1 MacBook Pro 16Gb | June 2022 | [Sebastian Krantz](https://sebastiankrantz.com/) | R
