@@ -1,6 +1,6 @@
-User contributed benchmarks involving *fastverse* packages. Please feel free to add yours. 
+**User contributed benchmarks involving *fastverse* packages. Please add yours!**
 
-#### Desirable benchmark features
+### Desirable benchmark features
 
 ID | Feature Name
 -- | ------------
