@@ -33,4 +33,4 @@ Title + Link | System | Date | Author | Features
 [Unique values: *collapse* vs. *data.table* vs. *dplyr*](https://johnmackintosh.net/blog/2020-11-25-collapse/#post-publishing-update) | - | December 2020 | [John MacKintosh](https://github.com/johnmackintosh) | T R
 [Vector processing benchmarks](https://github.com/kadyb/vector-benchmark) | - | May 2023 | [Krzysztof Dyba](https://github.com/kadyb) | L
 [Raster processing benchmarks](https://github.com/kadyb/raster-benchmark) | - | May 2023 | [Krzysztof Dyba](https://github.com/kadyb) | L
-[broadcasted addition ('+') of decimal numeric arrays: 'broadcast' ('R') vs 'Numpy' ('Python')](https://tony-aw.github.io/broadcast/about/e_benchmarks_numpy.html#results) | Windows 11, 32GB RAM, 2.50 GHz | April 2025 | Tony Wilkes | S C L
+[broadcasted addition ('+') of decimal numeric arrays: 'broadcast' ('R') vs 'Numpy' ('Python')](https://tony-aw.github.io/broadcast/about/benchmarks_numpy.html#results) | Windows 11, 32GB RAM, 2.50 GHz | April 2025 | Tony Wilkes | S C L
